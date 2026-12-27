@@ -1,14 +1,19 @@
-# Quizzical 🎯
+<div align="center">
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.41-02569B?logo=flutter)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-3.7-0175C2?logo=dart)](https://dart.dev/)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android)](https://www.android.com/)
-[![APK Size](https://img.shields.io/badge/APK%20Size-14--16%20MB-brightgreen)](#-download--install-apk)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+<img src="docs/images/cover.webp" width="100%" alt="Quizzical screenshots">
 
-**Quizzical** is a feature-rich, high-performance quiz application built with Flutter. Test your knowledge across a wide variety of categories, configure your challenge, and track your performance with real-time feedback—all in an intuitive, beautifully animated interface with Light & Dark theme support.
+# Quizzical
+
+**A quiz app with categories, bookmarks and score history**
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+
+</div>
 
 ---
+
+**Quizzical** is a feature-rich, high-performance quiz application built with Flutter. Test your knowledge across a wide variety of categories, configure your challenge, and track your performance with real-time feedback—all in an intuitive, beautifully animated interface with Light & Dark theme support.
 
 ## 📥 Download & Install (APK)
 
